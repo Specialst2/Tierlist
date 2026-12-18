@@ -6,6 +6,8 @@ Drag a character into a tier or back to Unranked. On touchscreens, hold the card
 
 The board saves your rankings in this browser.
 
+Select **Download PNG** to save the title and all six tiers as an image. The image leaves out unranked cards.
+
 ## Change the topic
 
 Edit [src/topic.ts](src/topic.ts). Give each topic a unique ID so its rankings stay separate. Set the title and provide a stable ID, display name, and icon URL for each item. Put local SVG files in [public/icons](public/icons).

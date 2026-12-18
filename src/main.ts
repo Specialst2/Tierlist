@@ -1,5 +1,6 @@
 import Sortable from 'sortablejs'
 import './style.css'
+import { downloadBoard } from './export'
 import { topic } from './topic'
 
 const grades = ['S', 'A', 'B', 'C', 'D', 'G']
@@ -28,7 +29,23 @@ unranked.textContent = 'Unranked'
 const pool = document.createElement('div')
 pool.className = 'lane pool'
 lanes.push(pool)
-main.append(title, board, unranked, pool)
+const header = document.createElement('header')
+const download = document.createElement('button')
+download.className = 'download'
+download.textContent = 'Download PNG'
+download.title = 'Save ranked characters as an image'
+download.addEventListener('click', async () => {
+  download.disabled = true
+  try {
+    await downloadBoard(board, topic.title, `${topic.id}-tier-list.png`)
+  } catch {
+    alert('Could not create the image. Check that the icons have loaded and try again.')
+  } finally {
+    download.disabled = false
+  }
+})
+header.append(title, download)
+main.append(header, board, unranked, pool)
 
 function restore() {
   const cards = new Map<string, HTMLButtonElement>()
@@ -86,7 +103,7 @@ for (const lane of lanes) {
 
 main.addEventListener('keydown', event => {
   const card = event.target
-  if (!(card instanceof HTMLButtonElement) || event.altKey || event.ctrlKey || event.metaKey) return
+  if (!(card instanceof HTMLButtonElement) || !card.matches('.card') || event.altKey || event.ctrlKey || event.metaKey) return
   const lane = card.parentElement!
   const index = lanes.indexOf(lane)
   switch (event.key) {

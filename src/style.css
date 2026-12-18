@@ -16,8 +16,28 @@ body {
   user-select: none;
   -webkit-user-select: none;
 }
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0 17px 22px 0;
+}
+.download {
+  background: #191919;
+  border: 1px solid #444;
+  border-radius: 9px;
+  color: white;
+  padding: 12px 16px;
+  font: 700 16px Inter, sans-serif;
+  letter-spacing: -.025em;
+  cursor: pointer;
+}
+.download:hover { background: #303030 }
+.download:disabled { opacity: .6; cursor: wait }
 h1 {
-  margin: 0 12px 22px 0;
+  margin: 0;
   font-size: 54px;
   font-weight: 875;
   line-height: 1.2;
@@ -78,7 +98,9 @@ h2 { font: inherit; margin: 30px 0 22px }
 .pool { padding: 0 11px 0 0; min-height: 71px }
 @media (max-width: 900px) {
   body { font-size: 18px; padding-left: 8px }
-  h1 { font-size: clamp(29px, 6vw, 40px); margin-bottom: 14px }
+  header { margin: 0 8px 14px 0 }
+  .download { font-size: 14px; padding: 10px 12px }
+  h1 { font-size: clamp(29px, 6vw, 40px) }
   .row { grid-template-columns: 14vw minmax(0, 1fr); min-height: 70px }
   .grade { font-size: 36px }
   .lane { gap: 5px; padding: 6px }
