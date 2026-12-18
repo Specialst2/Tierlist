@@ -13,3 +13,7 @@ Edit [src/topic.ts](src/topic.ts). Give each topic a unique ID so its rankings s
 ## Run locally
 
 Use Node.js 24. Run `npm ci` and `npm run dev`. Run `npm run build` to check TypeScript and build the static site.
+
+## Publish a new board
+
+Push the source changes to main. Run `npm run deploy` with write access to the repository. The command builds the site and publishes the output to the gh-pages branch.
