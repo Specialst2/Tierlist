@@ -10,9 +10,9 @@ body {
   margin: 0;
   background: black;
   color: white;
-  font: 760 27px/1.15 Inter, sans-serif;
+  font: 760 24px/1.15 Inter, sans-serif;
   letter-spacing: -.04em;
-  padding: 6px 0 32px 17px;
+  padding: 6px 0 28px 15px;
   user-select: none;
   -webkit-user-select: none;
 }
@@ -22,7 +22,7 @@ header {
   justify-content: space-between;
   flex-wrap: wrap;
   gap: 8px;
-  margin: 0 17px 22px 0;
+  margin: 0 15px 20px 0;
 }
 .download {
   background: #191919;
@@ -38,7 +38,7 @@ header {
 .download:disabled { opacity: .6; cursor: wait }
 h1 {
   margin: 0;
-  font-size: 54px;
+  font-size: 48px;
   font-weight: 875;
   line-height: 1.2;
   letter-spacing: -.043em;
@@ -46,15 +46,15 @@ h1 {
 .board { display: grid; gap: 4px }
 .row {
   display: grid;
-  grid-template-columns: 130px minmax(0, 1fr);
+  grid-template-columns: 117px minmax(0, 1fr);
   background: #131313;
-  min-height: 108.8px;
+  min-height: 98px;
 }
 .grade {
   display: grid;
   place-items: center;
   color: black;
-  font-size: 60px;
+  font-size: 54px;
   font-weight: 875;
   letter-spacing: 0;
 }
@@ -69,18 +69,18 @@ h1 {
   flex-wrap: wrap;
   align-content: center;
   align-items: center;
-  gap: 11px;
-  padding: 11px;
+  gap: 10px;
+  padding: 10px;
 }
 .card {
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 13px;
+  gap: 12px;
   border: 0;
   border-radius: 9px;
-  padding: 8px 21px;
-  min-height: 71px;
+  padding: 7px 19px;
+  min-height: 64px;
   max-width: 100%;
   background: black;
   color: white;
@@ -90,22 +90,22 @@ h1 {
   cursor: grab;
   -webkit-touch-callout: none;
 }
-.card img { width: 40px; height: 40px; pointer-events: none }
+.card img { width: 36px; height: 36px; pointer-events: none }
 .card:active { cursor: grabbing }
 .card:focus-visible { outline: 2px solid white }
 .ghost { opacity: .35 }
-h2 { font: inherit; margin: 30px 0 22px }
-.pool { padding: 0 11px 0 0; min-height: 71px }
+h2 { font: inherit; margin: 27px 0 20px }
+.pool { padding: 0 10px 0 0; min-height: 64px }
 @media (max-width: 900px) {
-  body { font-size: 18px; padding-left: 8px }
+  body { font-size: 16px; padding-left: 8px }
   header { margin: 0 8px 14px 0 }
   .download { font-size: 14px; padding: 10px 12px }
-  h1 { font-size: clamp(29px, 6vw, 40px) }
-  .row { grid-template-columns: 14vw minmax(0, 1fr); min-height: 70px }
-  .grade { font-size: 36px }
+  h1 { font-size: clamp(26px, 5.5vw, 36px) }
+  .row { grid-template-columns: 14vw minmax(0, 1fr); min-height: 64px }
+  .grade { font-size: 32px }
   .lane { gap: 5px; padding: 6px }
-  .card { min-height: 48px; padding: 6px 10px; gap: 7px }
-  .card img { width: 26px; height: 26px }
+  .card { min-height: 44px; padding: 6px 10px; gap: 7px }
+  .card img { width: 24px; height: 24px }
   h2 { margin: 18px 0 8px }
   .pool { padding-left: 0 }
 }
