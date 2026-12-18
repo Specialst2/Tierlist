@@ -33,7 +33,7 @@ const header = document.createElement('header')
 const download = document.createElement('button')
 download.className = 'download'
 download.textContent = 'Download PNG'
-download.title = 'Save ranked characters as an image'
+download.title = 'Save ranked tiers as an image'
 download.addEventListener('click', async () => {
   download.disabled = true
   try {

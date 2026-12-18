@@ -1,8 +1,8 @@
-# Doomsday tier list
+# Doomsday deaths tier list
 
 [Open the board](https://specialst2.github.io/Tierlist/).
 
-Drag a character into a tier or back to Unranked. On touchscreens, hold the card briefly before dragging. You can also focus a card with Tab and use the arrow keys. Up and Down change tiers. Left and Right change the order.
+Drag a death into a tier or back to Unranked. On touchscreens, hold the card briefly before dragging. You can also focus a card with Tab and use the arrow keys. Up and Down change tiers. Left and Right change the order.
 
 The board saves your rankings in this browser.
 
