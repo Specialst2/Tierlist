@@ -3,7 +3,7 @@ import './style.css'
 import { downloadBoard } from './export'
 import { topic } from './topic'
 
-const grades = ['S', 'A', 'B', 'C', 'D', 'G']
+const grades = ['S', 'A', 'B', 'C', 'D', 'F']
 const storageKey = `tierlist:${topic.id}`
 const main = document.querySelector('main')!
 const title = document.createElement('h1')
